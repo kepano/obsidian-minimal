@@ -54,7 +54,8 @@
 		--tab-text-color-focused: var(--bg1);
 		--tab-text-color-focused-active-current: var(--bg1);
 	}
-	.setting-hotkey {
+	.setting-hotkey,
+	.suggestion-hotkey {
 		background-color: transparent;
 		border: 1px solid var(--tx1);
 	}
@@ -103,12 +104,18 @@
 	.vertical-tab-nav-item:hover,
 	.mod-root .workspace-tab-header-status-icon,
 	.mod-root .workspace-tab-header:hover,
-	&:not(.colorful-active) .horizontal-tab-nav-item.is-active,
-	&:not(.colorful-active) .vertical-tab-nav-item.is-active,
+	.horizontal-tab-nav-item.is-active,
+	.vertical-tab-nav-item.is-active,
 	button.mod-cta,
 	.search-result-file-match:hover,
 	select:hover, .dropdown:hover {
 		color: var(--bg1);
+	}
+
+	// Default tabs stay light in eink, so the pin icon must stay dark on them.
+	// Modern tabs keep the light icon because their background is black.
+	&:not(.tabs-modern) .mod-root .workspace-tab-header-status-icon {
+		color: var(--tx1);
 	}
 
 	.is-flashing {

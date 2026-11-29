@@ -5611,7 +5611,9 @@ https://github.com/dracula/dracula-theme
   --tab-text-color-focused-active-current: var(--bg1);
 }
 .theme-light.minimal-eink-light .setting-hotkey,
-.theme-dark.minimal-eink-dark .setting-hotkey {
+.theme-light.minimal-eink-light .suggestion-hotkey,
+.theme-dark.minimal-eink-dark .setting-hotkey,
+.theme-dark.minimal-eink-dark .suggestion-hotkey {
   background-color: transparent;
   border: 1px solid var(--tx1);
 }
@@ -5666,7 +5668,9 @@ https://github.com/dracula/dracula-theme
 .theme-light.minimal-eink-light .search-result-file-matched-text,
 .theme-light.minimal-eink-light .vertical-tab-nav-item:hover,
 .theme-light.minimal-eink-light .mod-root .workspace-tab-header-status-icon,
-.theme-light.minimal-eink-light .mod-root .workspace-tab-header:hover, .theme-light.minimal-eink-light:not(.colorful-active) .horizontal-tab-nav-item.is-active, .theme-light.minimal-eink-light:not(.colorful-active) .vertical-tab-nav-item.is-active,
+.theme-light.minimal-eink-light .mod-root .workspace-tab-header:hover,
+.theme-light.minimal-eink-light .horizontal-tab-nav-item.is-active,
+.theme-light.minimal-eink-light .vertical-tab-nav-item.is-active,
 .theme-light.minimal-eink-light button.mod-cta,
 .theme-light.minimal-eink-light .search-result-file-match:hover,
 .theme-light.minimal-eink-light select:hover, .theme-light.minimal-eink-light .dropdown:hover,
@@ -5688,13 +5692,17 @@ https://github.com/dracula/dracula-theme
 .theme-dark.minimal-eink-dark .vertical-tab-nav-item:hover,
 .theme-dark.minimal-eink-dark .mod-root .workspace-tab-header-status-icon,
 .theme-dark.minimal-eink-dark .mod-root .workspace-tab-header:hover,
-.theme-dark.minimal-eink-dark:not(.colorful-active) .horizontal-tab-nav-item.is-active,
-.theme-dark.minimal-eink-dark:not(.colorful-active) .vertical-tab-nav-item.is-active,
+.theme-dark.minimal-eink-dark .horizontal-tab-nav-item.is-active,
+.theme-dark.minimal-eink-dark .vertical-tab-nav-item.is-active,
 .theme-dark.minimal-eink-dark button.mod-cta,
 .theme-dark.minimal-eink-dark .search-result-file-match:hover,
 .theme-dark.minimal-eink-dark select:hover,
 .theme-dark.minimal-eink-dark .dropdown:hover {
   color: var(--bg1);
+}
+.theme-light.minimal-eink-light:not(.tabs-modern) .mod-root .workspace-tab-header-status-icon,
+.theme-dark.minimal-eink-dark:not(.tabs-modern) .mod-root .workspace-tab-header-status-icon {
+  color: var(--tx1);
 }
 .theme-light.minimal-eink-light .is-flashing,
 .theme-dark.minimal-eink-dark .is-flashing {
