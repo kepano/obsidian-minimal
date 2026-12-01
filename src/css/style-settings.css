@@ -673,7 +673,7 @@ settings:
 		title: H2 font size
 		description: Accepts any CSS font-size value
 		type: variable-text
-		default: 1em
+		default: 1.05em
 	-
 		id: h2-weight
 		title: H2 font weight
@@ -746,7 +746,7 @@ settings:
 		id: h3-weight
 		title: H3 font weight
 		type: variable-number-slider
-		default: 600
+		default: 500
 		min: 100
 		max: 900
 		step: 100
