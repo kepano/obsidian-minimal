@@ -338,6 +338,18 @@ body {
 		margin-inline: var(--container-table-margin) !important;
 		padding-inline-start: var(--table-drag-padding);
 	}
+	// Keep short tables aligned with the text and center wider tables.
+	.maximize-tables-auto & {
+		> :is(.cm-table-widget, .el-table):not(:is(.table-wide, .table-100, .cards) *) {
+			--table-margin: 0;
+			--table-width: auto;
+			width: fit-content;
+			min-width: min(100%, var(--content-line-width) + var(--table-drag-space)*2);
+			max-width: min(100%, var(--container-table-max-width));
+			margin-inline: auto !important;
+			padding-inline: min(var(--table-drag-space), var(--content-margin-start));
+		}
+	}
 	.table-wrapper {
 		width: var(--table-wrapper-width);
 	}
