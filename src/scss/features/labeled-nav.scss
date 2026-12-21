@@ -96,6 +96,9 @@ https://github.com/sponsors/kepano
 
 			.sidebar-toggle-button.mod-primary {
 				position: absolute;
+				// stay above the tab headers (z-index: 1 in Obsidian core),
+				// which reach top: 0 when --labeled-nav-top-margin is 0
+				z-index: 2;
 				justify-content: flex-end;
 				padding-right: var(--size-4-2);
 				top: 0;
