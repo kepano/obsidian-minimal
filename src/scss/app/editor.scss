@@ -47,6 +47,17 @@ body :not(.canvas-node) .markdown-source-view.mod-cm6 .cm-gutters {
 body :not(.canvas-node) .markdown-source-view.mod-cm6.is-rtl .cm-gutters {
 	right: 0;
 }
+/* Gutters are positioned against .cm-sizer when backlinks are in the document, so it takes over the start margin */
+.markdown-source-view.mod-cm6 > .cm-editor > .cm-scroller {
+	&:has(> .cm-sizer.has-backlinks) {
+		padding-inline-start: 0;
+	}
+	> .cm-sizer.has-backlinks {
+		padding: var(--file-margins);
+		padding-block: 0;
+		padding-inline-end: 0;
+	}
+}
 
 body {
 	--line-number-color: var(--text-faint);
