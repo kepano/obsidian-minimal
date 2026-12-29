@@ -32,7 +32,7 @@
 	--background-modifier-form-field-highlighted: var(--background-secondary);
 
 	.markdown-source-view.mod-cm6 .cm-gutters {
-		margin-left: 0;
+		margin-inline-start: 0;
 	}
 	&.theme-light .menu {
 		--interactive-normal: var(--background-modifier-hover);
